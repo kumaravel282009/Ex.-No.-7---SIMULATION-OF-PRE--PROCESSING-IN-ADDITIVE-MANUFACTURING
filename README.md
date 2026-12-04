@@ -47,8 +47,8 @@
 <img width="1917" height="865" alt="Screenshot 2026-12-02 135228" src="https://github.com/user-attachments/assets/e793e46c-520a-48c4-adba-faa4f6fd2748" />
 <img width="1917" height="877" alt="Screenshot 2026-12-02 135222" src="https://github.com/user-attachments/assets/65e9812b-2429-4263-ae30-b866679a9496" />
 
-### Name:Mukeshwaran T
-### Register Number:26016869
+### Name:Kumaravel R
+### Register Number:26010407
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
